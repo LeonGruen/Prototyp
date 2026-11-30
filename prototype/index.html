@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f2">
+    <meta name="description" content="Finde und reserviere ruhige Räume für gemeinsame Projektarbeit.">
+    <title>Freiraum – Räume für gemeinsame Projektarbeit</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Freiraum – Raum finden">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>Freiraum</span>
+      </a>
+      <nav class="primary-nav" aria-label="Hauptnavigation">
+        <button type="button" class="nav-button" data-action="search">Raum finden</button>
+        <button type="button" class="nav-button" data-action="my-reservations">Meine Reservierungen</button>
+      </nav>
+      <span class="demo-label"><span class="demo-dot" aria-hidden="true"></span>Prototyp</span>
+    </header>
+
+    <main id="app" class="page-shell" tabindex="-1" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <span>Gemeinsam an Projekten arbeiten – in einem Raum, der zu euch passt.</span>
+      <span>Räume und Belegungen sind Beispieldaten.</span>
+    </footer>
+  </body>
+</html>
