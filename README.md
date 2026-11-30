@@ -23,3 +23,7 @@ ist eine lokale Demo auf einem Gerät und lädt keine Personen ein.
 
 Der verwendete Produktprototyp-Skill liegt unter
 `.github/skills/product-prototype/SKILL.md`.
+
+## Erstellt von
+
+Leon Grünewald und Kaan Akkaya
